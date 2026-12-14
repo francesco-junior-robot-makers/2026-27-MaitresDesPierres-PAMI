@@ -1,4 +1,1 @@
-<xml xmlns="http://www.w3.org/1999/xhtml">
-  <block type="pxt-on-start"></block>
-  <block type="device_forever"></block>
-</xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="Ny-jf-W}TKKZ=}:OWKbI" x="20" y="20"></block><block type="device_forever" id="9l7^[)+S]pc}|9./[.#d" x="225" y="20"></block></xml>
